@@ -1,0 +1,24 @@
+== Phase 2a: parcels sorted by deadline, then priority (10 parcels) ==
+  P01  deadline D1  priority 4  16 kg  value  54  -> node 1
+  P08  deadline D1  priority 3   8 kg  value  44  -> node 3
+  P04  deadline D2  priority 5  15 kg  value  62  -> node 4
+  P05  deadline D3  priority 2  20 kg  value  30  -> node 5
+  P10  deadline D3  priority 1  21 kg  value  20  -> node 1
+  P02  deadline D4  priority 5  12 kg  value  58  -> node 2
+  P03  deadline D4  priority 3  16 kg  value  38  -> node 3
+  P09  deadline D4  priority 3   6 kg  value  38  -> node 2
+  P06  deadline D5  priority 1   8 kg  value  16  -> node 6
+  P07  deadline D6  priority 5  12 kg  value  54  -> node 7
+
+== Phase 2b: knapsack (capacity 50 kg) ==
+  selected 5 parcels: ['P08', 'P04', 'P02', 'P09', 'P06']
+  weight 49/50 kg, value 218 (greedy would get 210)
+
+== Phase 3: route (depot = node 0) ==
+  stops to visit: [2, 3, 4, 6]
+  delivery order: 0 -> 3 -> 2 -> 4 -> 6 -> 0
+  full road path: 0 -> 3 -> 2 -> 3 -> 4 -> 5 -> 6 -> 0
+  total distance: 273 km (nearest neighbour: 273 km)
+
+== Runtime (ms) ==
+  sort=0.0184  knapsack=0.062  dijkstra=0.0272  tsp=0.0191  total=0.1267
